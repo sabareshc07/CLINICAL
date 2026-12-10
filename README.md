@@ -1,8 +1,8 @@
-# Authrex
+# Clinical Prior-Authorization Support
 
-Authrex is a prior-authorization support application for healthcare teams. It helps organize clinical documentation, evaluate cases against payer policies, and prepare evidence-backed decisions for human review.
+This project is a prior-authorization support application for healthcare teams. It helps organize clinical documentation, evaluate cases against payer policies, and prepare evidence-backed decisions for human review.
 
-Authrex is decision support, not a substitute for clinical judgment or payer review. Verify all generated content before using it in a real authorization workflow.
+This application provides decision support, not a substitute for clinical judgment or payer review. Verify all generated content before using it in a real authorization workflow.
 
 ## Features
 
@@ -39,10 +39,10 @@ From the repository root, copy the example environment file:
 Copy-Item .env.example .env
 ```
 
-For a local development setup, set `DATABASE_URL` to use the PostgreSQL host port configured in `docker-compose.yml`:
+For a local development setup, set `DATABASE_URL` to use the PostgreSQL host port configured in `docker-compose.yml`. Replace the placeholders with the credentials and database name configured for the `postgres` service:
 
 ```text
-DATABASE_URL=postgresql://authrex:authrex@localhost:15432/authrex
+DATABASE_URL=postgresql://user:password@localhost:15432/database
 ```
 
 Set `OPENROUTER_API_KEY`, `ANTHROPIC_API_KEY`, or the appropriate AWS credentials for the provider selected by `LLM_PROVIDER`. Keep `.env` private and do not commit it.
